@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignments</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+}
+
+header{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.container{
+width:90%;
+max-width:1000px;
+margin:30px auto;
+}
+
+.assignment{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+button,a{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+margin-top:10px;
+}
+
+button:hover,a:hover{
+background:#1d4ed8;
+}
+
+.success{
+display:none;
+margin-top:15px;
+padding:10px;
+background:#d1fae5;
+color:#065f46;
+border-radius:8px;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>📝 Assignments</h1>
+<p>Physics Homework and Tasks</p>
+</header>
+
+<div class="container">
+
+<div class="assignment">
+<h2>Assignment 1: Motion Worksheet</h2>
+<p><strong>Topic:</strong> Motion and Speed</p>
+<p><strong>Due Date:</strong> December 20, 2026</p>
+
+<button onclick="submitAssignment('msg1')">
+Submit Assignment
+</button>
+
+<div id="msg1" class="success">
+✅ Assignment Submitted Successfully!
+</div>
+</div>
+
+<div class="assignment">
+<h2>Assignment 2: Newton's Laws</h2>
+<p><strong>Topic:</strong> Force and Motion</p>
+<p><strong>Due Date:</strong> December 27, 2026</p>
+
+<button onclick="submitAssignment('msg2')">
+Submit Assignment
+</button>
+
+<div id="msg2" class="success">
+✅ Assignment Submitted Successfully!
+</div>
+</div>
+
+<div class="assignment">
+<h2>Assignment 3: Energy</h2>
+<p><strong>Topic:</strong> Kinetic and Potential Energy</p>
+<p><strong>Due Date:</strong> January 5, 2027</p>
+
+<button onclick="submitAssignment('msg3')">
+Submit Assignment
+</button>
+
+<div id="msg3" class="success">
+✅ Assignment Submitted Successfully!
+</div>
+</div>
+
+<a href="index.html">⬅ Back to Home</a>
+
+</div>
+
+<script>
+
+function submitAssignment(id){
+document.getElementById(id).style.display = "block";
+}
+
+</script>
+
+</body>
+</html>

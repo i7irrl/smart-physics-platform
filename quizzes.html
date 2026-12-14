@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics Quiz</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+}
+
+header{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.container{
+width:90%;
+max-width:800px;
+margin:30px auto;
+}
+
+.quiz-box{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.question{
+font-size:22px;
+margin-bottom:20px;
+}
+
+.option{
+margin:15px 0;
+font-size:18px;
+}
+
+button,a{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+}
+
+.result{
+margin-top:20px;
+padding:15px;
+border-radius:8px;
+font-weight:bold;
+display:none;
+}
+
+.correct{
+background:#d1fae5;
+color:#065f46;
+}
+
+.wrong{
+background:#fee2e2;
+color:#991b1b;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>✅ Physics Quiz</h1>
+<p>Test Your Knowledge</p>
+</header>
+
+<div class="container">
+
+<div class="quiz-box">
+
+<div class="question">
+What is the SI unit of force?
+</div>
+
+<div class="option">
+<input type="radio" name="answer" value="wrong">
+ Joule
+</div>
+
+<div class="option">
+<input type="radio" name="answer" value="correct">
+ Newton
+</div>
+
+<div class="option">
+<input type="radio" name="answer" value="wrong">
+ Meter
+</div>
+
+<button onclick="checkAnswer()">
+Submit
+</button>
+
+<div id="result" class="result"></div>
+
+<br><br>
+
+<a href="index.html">⬅ Back to Home</a>
+
+</div>
+
+</div>
+
+<script>
+
+function checkAnswer(){
+
+let answers =
+document.getElementsByName("answer");
+
+let selected = "";
+
+for(let i=0;i<answers.length;i++){
+
+if(answers[i].checked){
+selected = answers[i].value;
+}
+
+}
+
+let result =
+document.getElementById("result");
+
+if(selected === ""){
+
+result.style.display = "block";
+result.className = "result wrong";
+result.innerHTML = "⚠ Please select an answer.";
+
+}
+
+else if(selected === "correct"){
+
+result.style.display = "block";
+result.className = "result correct";
+result.innerHTML =
+"✅ Correct Answer!<br>Score: 1/1";
+
+}
+
+else{
+
+result.style.display = "block";
+result.className = "result wrong";
+result.innerHTML =
+"❌ Incorrect Answer.<br>Correct Answer: Newton<br>Score: 0/1";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

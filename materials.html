@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Materials</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+}
+
+header{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.container{
+width:90%;
+max-width:1000px;
+margin:30px auto;
+}
+
+.lesson{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+button,a{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+margin-top:10px;
+}
+
+.lesson-content{
+display:none;
+margin-top:15px;
+padding:15px;
+background:#eef4ff;
+border-radius:8px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>📚 Learning Materials</h1>
+<p>Physics Resources for High School Students</p>
+</header>
+
+<div class="container">
+
+<div class="lesson">
+<h2>Chapter 1: Motion</h2>
+<p>Introduction to motion, speed, and displacement.</p>
+
+<button onclick="showLesson('lesson1')">
+View Lesson
+</button>
+
+<div id="lesson1" class="lesson-content">
+Motion is the change in position of an object over time.
+Speed = Distance ÷ Time.
+</div>
+</div>
+
+<div class="lesson">
+<h2>Chapter 2: Newton's Laws</h2>
+<p>Understanding forces and motion.</p>
+
+<button onclick="showLesson('lesson2')">
+View Lesson
+</button>
+
+<div id="lesson2" class="lesson-content">
+Newton's First Law:
+An object remains at rest or in motion unless acted on by an external force.
+</div>
+</div>
+
+<div class="lesson">
+<h2>Chapter 3: Energy</h2>
+<p>Forms and conservation of energy.</p>
+
+<button onclick="showLesson('lesson3')">
+View Lesson
+</button>
+
+<div id="lesson3" class="lesson-content">
+Energy cannot be created or destroyed.
+It can only be transformed from one form to another.
+</div>
+
+</div>
+
+<a href="index.html">⬅ Back to Home</a>
+
+</div>
+
+<script>
+
+function showLesson(id){
+
+let lesson=document.getElementById(id);
+
+if(lesson.style.display==="block"){
+lesson.style.display="none";
+}else{
+lesson.style.display="block";
+}
+
+}
+
+</script>
+
+</body>
+</html>
